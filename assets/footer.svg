@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <line x1="0" y1="8" x2="900" y2="8" stroke="#221B28" stroke-width="1"/>
+  <text x="450" y="28" text-anchor="middle" fill="#6B5E6D" font-size="10" letter-spacing="2" class="mono">EOF · NO LOGS KEPT</text>
+</svg>

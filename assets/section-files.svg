@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <text x="2" y="18" fill="#8E7F8F" font-size="10.5" font-weight="600" letter-spacing="2" class="mono">SELECTED WORK</text>
+  <line x1="138" y1="14" x2="898" y2="14" stroke="#221B28" stroke-width="1"/>
+</svg>

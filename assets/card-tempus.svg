@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="146" viewBox="0 0 442 146" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="440.5" height="144.5" rx="8" fill="#0E0B12" stroke="#261E2B" stroke-width="1.2"/>
+
+  <!-- Category + quiet badge -->
+  <circle cx="27" cy="24" r="2.8" fill="#DF93A2"/>
+  <text x="37" y="27.5" fill="#8C7D8D" font-size="10" font-weight="600" letter-spacing="1.4" class="mono">PENTEST REPORT</text>
+
+  <rect x="344.0" y="14" width="74.0" height="20" rx="4" fill="#19121E" stroke="#DF93A2" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="381.0" y="27.5" text-anchor="middle" fill="#DF93A2" font-size="9.5" font-weight="600" letter-spacing="0.8" class="mono">CVSS 9.8</text>
+
+  <!-- Title & description -->
+  <text x="24" y="60" fill="#F5EFF4" font-size="18.5" font-weight="600" class="sans">Tempus Fugit 3</text>
+  <text x="24" y="81" fill="#A99BA9" font-size="12.5" class="sans">Jinja2 SSTI chained across a Docker boundary</text>
+  <text x="24" y="97" fill="#8F8190" font-size="12.5" class="sans">into full host root compromise.</text>
+
+  <!-- Footer -->
+  
+  <rect x="24" y="106" width="77" height="20" rx="4" fill="#15111B" stroke="#261E2D" stroke-width="1"/>
+  <text x="62.6" y="119.5" text-anchor="middle" fill="#9E8F9F" font-size="9.5" font-weight="500" letter-spacing="0.7" class="mono">5/5 FLAGS</text>
+  <rect x="109.19999999999999" y="106" width="64" height="20" rx="4" fill="#15111B" stroke="#261E2D" stroke-width="1"/>
+  <text x="141.0" y="119.5" text-anchor="middle" fill="#9E8F9F" font-size="9.5" font-weight="500" letter-spacing="0.7" class="mono">VULNHUB</text>
+  <text x="418" y="120" text-anchor="end" fill="#DF93A2" font-size="10.5" font-weight="600" letter-spacing="1" class="mono">READ -></text>
+</svg>
